@@ -4,11 +4,11 @@ class Makevn < Formula
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/antonillos/makevn/releases/download/v0.7.0/makevn-v0.7.0-aarch64-apple-darwin.tar.gz"
-    sha256 "982cb77acf05d8ec072908beee55752cf5f0cec411b8a657bb815a4155be4887"
+    url "https://github.com/antonillos/makevn/releases/download/v0.8.0/makevn-v0.8.0-aarch64-apple-darwin.tar.gz"
+    sha256 "5cb939a925a66704d96b11d252ba7f6f20e89213c4ef10dcac89bef878d45f53"
   else
-    url "https://github.com/antonillos/makevn/releases/download/v0.7.0/makevn-v0.7.0-x86_64-apple-darwin.tar.gz"
-    sha256 "4433bbfb5f157111fe4c0b73541b4cfb0a596bc1c0ce15ac0bf2a411006a7755"
+    url "https://github.com/antonillos/makevn/releases/download/v0.8.0/makevn-v0.8.0-x86_64-apple-darwin.tar.gz"
+    sha256 "e4246c8913cb82e5474d2a33632cfb7da7e6de359fe22bbe4865f7a0dae90376"
   end
 
   def install
